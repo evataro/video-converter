@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1765620201920,
+      "tag": "0000_flaky_sasquatch",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1765620338978,
+      "tag": "0001_odd_marrow",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1765624442202,
+      "tag": "0002_tranquil_hex",
+      "breakpoints": true
+    }
+  ]
+}

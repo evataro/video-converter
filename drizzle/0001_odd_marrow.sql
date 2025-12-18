@@ -1,0 +1,21 @@
+CREATE TABLE `conversions` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`userId` int NOT NULL,
+	`originalFileName` varchar(255) NOT NULL,
+	`originalFormat` varchar(50) NOT NULL,
+	`originalFileSize` int NOT NULL,
+	`originalFileKey` varchar(255) NOT NULL,
+	`originalFileUrl` text NOT NULL,
+	`convertedFileKey` varchar(255),
+	`convertedFileUrl` text,
+	`convertedFileSize` int,
+	`quality` enum('high','standard','low') NOT NULL DEFAULT 'standard',
+	`status` enum('pending','processing','completed','failed') NOT NULL DEFAULT 'pending',
+	`progress` int NOT NULL DEFAULT 0,
+	`errorMessage` text,
+	`startedAt` timestamp,
+	`completedAt` timestamp,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	CONSTRAINT `conversions_id` PRIMARY KEY(`id`)
+);
